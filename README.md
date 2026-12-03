@@ -2,6 +2,12 @@
 
 A full-stack collaborative Kanban board demo showcasing **Next.js (App Router)**, **FastAPI (Async)**, **PostgreSQL (ACID Transactions & Optimistic Locking)**, and **Redis (Read-Through Cache, Distributed Lock, and Rate Limiting)**.
 
+## Demo video
+
+[Watch or download the 46-second TaskFlow demo](docs/TaskFlow-demo.mp4)
+
+The recording shows task creation, moves through In Progress and Done, persistence after refresh, Redis cache MISS → HIT, the audit log, and task deletion. It can be viewed even when the demo backend is offline.
+
 ## Architecture Highlights
 
 1. **Next.js 15 (`frontend/`)**
