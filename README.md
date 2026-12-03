@@ -4,7 +4,9 @@ A full-stack collaborative Kanban board demo showcasing **Next.js (App Router)**
 
 ## Demo video
 
-[Watch or download the 46-second TaskFlow demo](docs/TaskFlow-demo.mp4)
+https://github.com/user-attachments/assets/9580ebcb-dd8c-4003-957b-b95839f10da4
+
+[Download the MP4](docs/TaskFlow-demo.mp4)
 
 The recording shows task creation, moves through In Progress and Done, persistence after refresh, Redis cache MISS → HIT, the audit log, and task deletion. It can be viewed even when the demo backend is offline.
 
