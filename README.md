@@ -60,3 +60,13 @@ cd frontend
 npx tsc --noEmit
 npm run build
 ```
+
+## Hosted demo
+
+- Frontend: https://taskflow-demo-eta.vercel.app (Vercel, root directory `frontend`)
+- API: https://taskflow-api-mz3d.onrender.com (Render)
+- API docs: https://taskflow-api-mz3d.onrender.com/docs
+
+`render.yaml` provisions the FastAPI service, PostgreSQL, and Redis-compatible Key Value in Oregon. Both datastores accept private connections only. The backend accepts Render PostgreSQL connection URLs and uses the asyncpg driver. The public API URL is set in `frontend/.env.production`; a Vercel `NEXT_PUBLIC_API_URL` variable can override it.
+
+All Render resources use free compute plans for this demo. The API sleeps after 15 minutes without traffic and can take about a minute to wake. Free PostgreSQL expires 30 days after creation; upgrade before expiry to keep the demo available. Free Key Value is in-memory and loses cache data on restart. Task data is stored in PostgreSQL.
